@@ -1,0 +1,39 @@
+EJTL VÕISTLUSPULT 1.11 — KONTROLLITUD 11.12.2026
+
+Võistlusloogika:
+- 54 katsega läbimäng, voorud ja grupivahetused.
+- Kaalu alumine/ülemine piir, võistlusväline staatus, raskuse ja LOT-i järjekord.
+- Sisestusparandus, lisakatse, rekordierandid, ebaõnnestunud katse, X.
+- Meeste ja naiste eraldi protokollid ning rekordiarvestus.
+
+Veebikiht:
+- Sekretäri sisselogimine, parooli ja CSRF-i kontroll.
+- Vaataja ei saa muuta andmeid, lugeda varukoopiaid ega laadida eraprotokolli.
+- Kohtunik muudab ainult enda häält; kella käivitab peakohtunik.
+- Avalikus seisus puuduvad pääsutunnused, paranduste logi ja sünniaastad.
+- Katkenud vastuse korduspäring ja neli samaaegset sama toimingu päringut:
+  tulemus salvestub ühe korra.
+- Serveri rakenduse taaskäivitus säilitab andmed, ühendused ja päringutunnused.
+- Varukoopia eelvaade ei muuda andmeid; import nõuab sama faili ja muutumata seisu.
+- Allalaaditud SQLite failis puuduvad serveri pääsutunnused.
+
+Päris brauser ja Gunicorni server arenduskeskkonnas:
+- Sisselogimine ning 1.10 varukoopia import eelvaate ja asendamisega.
+- Kõik kuus ekraanivaadet avanevad vaatamislingiga.
+- Kolm eraldi telefoniseanssi; peakohtuniku kell ja kolm otsust.
+- Ekraani võrguühenduse katkemine ning taastumine ilma lehte uuesti avamata.
+- 15 sekundi järel vahetuvad pausitabelid ning järjekorra automaatne taastumine.
+- Pausitabeli paigutus 1920 × 1200 ja 1366 × 768 ekraanil ilma kerimiseta.
+- PDF-i tegelik allalaadimine, automaatsete varukoopiate loend, kohtuniku vabastamine.
+- Kohaliku versiooni sekretäri sisestusvoog töötab endiselt.
+
+Koormuse kontroll arenduskeskkonnas:
+36 sportlast, 280 rekordirida, 12 samaaegset lugejat, 120 päringut.
+Kõik päringud õnnestusid. Mediaanaeg 0.003 s, pikim 1.561 s.
+Täisseis 114388 baiti; muutumata seisu kinnitus 54 baiti.
+Need mõõtmised ei ole Renderi teenuse ega võistluspaiga interneti kiiruse lubadus.
+
+Renderi YAML vastab Renderi avalikule konfiguratsiooniskeemile.
+Docker-konteinerit ei ole selles keskkonnas ehitatud ja Renderisse pole teenust
+paigaldatud. Avaliku HTTPS-aadressi, tegeliku majutuse ning võistluspaiga
+interneti läbimäng tuleb teha pärast teenuse loomist. Juhis on paketis.

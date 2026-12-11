@@ -1,0 +1,55 @@
+EJTL VÕISTLUSPULT 1.11
+Kolmevõistluse sekretärisüsteem ja ekraanigraafika.
+Kaivita.bat käivitab kohaliku versiooni. Internetiversiooni juhis: Render-juhend.md.
+
+OLEMASOLEVA VÕISTLUSE JÄTKAMINE
+Sulge vana server. Paki uus programm eraldi kausta. Kopeeri vana voistlus.sqlite
+uude EJTL-kausta Kaivita.bat kõrvale ENNE esimest käivitust. Hoia vanast failist
+varukoopia alles. Täpsem uuenduste juhend: Uuendus-1.11.txt.
+
+KÄIVITAMINE
+1. Paki ZIP lahti. Windows 10/11 x64 Python on kaasas.
+2. Kaivita.bat avab päris võistluse. Proovi.bat avab eraldi proovivõistluse.
+3. Hoia serveri käivitusaken lahti. Sekretäri töökoht avaneb selles arvutis brauseris.
+4. macOS/Linux: Python 3.11 või uuem, käsk python3 server.py.
+5. Menüüs „Ekraanid ja failid” on kohtvõrgu aadressid, kohtuniku kood ja QR-kood.
+   Telefonid ja ekraanide brauserid peavad olema samas kohalikus võrgus.
+   Windowsi tulemüüris luba programm eravõrgus. Internetti programm ei vaja.
+   OBS-i brauseriallikasse lisa /eeter aadress; internetti vajab OBS ülekande saatmiseks.
+6. Erineva sisu jaoks peab igal ekraanil olema eraldi brauserivaade/seade või arvuti
+   eraldi laiendatud töölaua väljund. HDMI-jagur kopeerib sama pilti.
+
+VÕISTLUSE ETTEVALMISTUS
+• „Võistlus ja nimekiri”: seadista arvestused, kaalukategooriad ja võistlusviis.
+• Lisa sportlased või kopeeri Excelist 7–10 veergu. Täpne veerujärjekord on impordivälja juures.
+• „Sessioonid ja grupid”: loo sessioonid, filtreeri/märgi sportlased ja määra grupid.
+• Loosi LOT-numbrid. Nimekirja saab enne võistluse algust endiselt parandada ja loosida uuesti.
+• „Rekordid”: impordi tabelid, määra jälgitavad sarjad ja lubatud rekordierandid.
+• „Printimine”: prindi kaalumisjärjekord, kaalumislehed, võistlejakaardid, katsekaardid
+  pukikõrguste lehed ja varustuse kontrolli lehed. Dokumendid saab printida eraldi või ühe komplektina.
+• „Kaalumisandmed”: sisesta paberilt kehakaal, algraskused ja pukiseaded.
+  Kategooriast väljas kehakaal on lubatud ainult võistlusväliseks märgitud osalejal.
+• Jalaplokid on vaikimisi EI ja liftoff JAH, vajadusel muuda.
+
+VÕISTLUSE AJAL
+• Ava „Võistlus”, vali sessioon ja „Alusta sessiooni”.
+• Peakohtuniku „Käivita 60 s” aktiveerib järgmise sportlase ja käivitab kella.
+  Sekretäri „Kangil” nupp jääb käsitsi juhtimise võimaluseks.
+• Kolm kohtunikku annavad otsused telefonist; sekretär saab hääli sisestada tabeli kohal.
+• Järgmised ringid ja grupid leitakse automaatselt raskuse ja LOT-numbri järgi.
+• Kiirnupud +0 ja +2.5 sisestavad järgmise raskuse; pliiats parandab olemasolevat.
+• Katsekaartide tähtajad jooksevad järgmise katse lahtri kõrval; Enter salvestab raskuse.
+• Sekretäri sisestusparandus: pliiats katse juures. Põhjenduse kirjutamist ei nõuta.
+• Lavatagusel ekraanil vahetuvad pausi ajal kategooriate ja absoluutarvestuste tabelid iga 15 sekundi järel.
+• Pausi määrab sekretär minutites. Automaatseid 10/20 minuti pause ei käivitata.
+• Jõutõmbe kolmanda katse sportlase muudatustele on kaks eraldi lahtrit.
+• X jätab sama ala ülejäänud katsed ära, mitte kogu võistluse.
+
+VÕISTLUSE LÕPUS
+„Printimine” → „Naiste protokoll PDF” või „Meeste protokoll PDF”.
+PDF-is on katsed, tulemused, absoluutarvestused, püstitatud rekordid ja uus rekorditabel.
+Poolelioleva võistluse PDF kannab märget ESIALGNE SEIS.
+Laadi ka andmebaasi varukoopia. Uue võistluse jaoks kasuta uut kausta.
+
+KÕIK 1.11 MUUDATUSED JA TÄPSEMAD KASUTUSJUHISED: Uuendus-1.11.txt
+Enne võistlust kontrolli telefonid, ekraanid, printer ja andmete varundamine päris kohapeal.

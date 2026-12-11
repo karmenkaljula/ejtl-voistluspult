@@ -1,0 +1,42 @@
+EJTL VÕISTLUSPULT 1.11
+11.12.2026
+
+UUENDUS 1.10 → 1.11
+
+1. INTERNETIVERSIOON
+Renderi majutuseks on lisatud eraldi veebiserver, Dockerfile, render.yaml ja
+seadistusjuhend. Sekretär logib sisse parooliga; kohtunikud ühenduskoodiga.
+Ekraanidel ja OBS-is on ainult vaatamiseks mõeldud lingid.
+Andmed ja kohtunike ühendused säilivad serveri püsival kettal.
+Sama korduspäring rakendatakse ainult üks kord; puuduva ühenduse korral
+kuvatakse veateade ja avalikud ekraanid peidavad aegunud info.
+
+2. SENISE VÕISTLUSE IMPORT
+Veebiversioonis: Ekraanid ja failid → Impordi senine võistlus.
+Vali vana programmi voistlus.sqlite fail, vaata kokkuvõte üle ja kinnita
+asendamine. Enne asendamist tehakse varukoopia. Kohtunikud liituvad uuesti.
+
+3. VARUKOOPIAD
+Veebiversioonis on varukoopia allalaadimine ja automaatsed varukoopiad.
+Automaatsed koopiad tehakse muutuste korral kuni üks kord minutis;
+alles jääb 120 viimast. Veebi- ja kohalik versioon ei sünkrooni automaatselt.
+
+4. LAVATAGUSE EKRAANI PAUSIVAADE
+Soojendusala ekraan vahetab pausi ajal kogu võistluse kaalukategooriate ja
+absoluutarvestuste tabeleid 15 sekundi järel. Ülal on pausi minutid ja sekundid.
+LOT ja kehakaal jäävad tabelisse. Algraskused ja prognoos on hallid,
+sooritatud tulemused valged. GL arvestab sooritatud tõsteid.
+Pausi lõppedes taastub senine järjekorravaade. Töötab ka kohalikus versioonis.
+
+KOHALIKU PROGRAMMI UUENDAMINE
+Sulge vana server. Paki uus programm eraldi kausta. Kopeeri vana
+voistlus.sqlite uude EJTL-kausta Kaivita.bat kõrvale enne käivitamist.
+Hoia eelmine programm ja varukoopia alles.
+
+VEEBIS KÄIVITAMINE
+Kasuta eraldi EJTL-Render-1.11.zip paketti ja Render-juhend.md juhendit.
+See vajab sinu GitHubi ja Renderi kontot ning tasulise teenuse püsivat ketast.
+Renderi aadress tekib pärast teenuse paigaldamist. Majutus pole ZIP-failis
+juba aktiveeritud.
+
+Eelnevate versioonide võistlusloogika säilib. Klubide arvestust ei lisatud.
